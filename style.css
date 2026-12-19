@@ -1,0 +1,72 @@
+header > div {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+header figure {
+    margin: 0;
+}
+
+header img {
+    width: 150px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+header h1 {
+    color: var(--white-color);
+    font-size: 3rem;
+    margin-bottom: 5px;
+}
+
+header p {
+    margin-top: 0;
+    font-size: 0.85rem;
+    Line-height: 1.6;
+    text-align: left;
+}
+:root {
+    --main-color: #1E3A8A;
+    --accent-color: #F59E0B;
+    --text-color:#333333;
+    --background-color:#F3F4F6;
+    --white-color:#FFFFFF;
+}
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+h1 {
+    color: var(--main-color);
+    font-size: 2.5 rem;
+    font-weight: 700;
+}
+h2, h3 {
+    color: var(--main-color);
+    font-weight: 600;
+}
+p {
+   font-size: 16px;
+   line-height: 1.6;
+   letter-spacing: 0.5px;
+   text-align: left; 
+}
+body {
+    font-family:  "Roboto", sans-serif;
+    font-size:  1rem;  
+}
+hi, h2, h3 {
+    font-family: "poppins", sans-serif;
+}
+header  {
+    background-image: url("hero.png");
+    background-size: cover;
+    background-position: center;
+    color:  var(--white-color);
+    padding: 25px;
+    text-align: left;
+    }
+    h2  {
+        text-transform:uppercase;
+    }
